@@ -71,6 +71,11 @@
       "mensaje": "¡Día nacional del escultor 🗽!",
       "color": "crimson",
       "fondo": "antiquewhite"
+    },
+    "12-6": {
+      "mensaje": "¡Día Nacional del Gaucho y el Productor de Radio y Televisión 🧉🇦🇷📺🎙!",
+      "color": "crimson",
+      "fondo": "antiquewhite"
     }
   }
 }
