@@ -76,6 +76,11 @@
       "mensaje": "¡Día Nacional del Gaucho y el Productor de Radio y Televisión 🧉🇦🇷📺🎙!",
       "color": "crimson",
       "fondo": "antiquewhite"
-    }
+    },
+    "12-09": {
+      "mensaje": "¡Día Internacional de la Informática 💻!,
+      "color": "green",
+      "fondo": "black"
+    },
   }
 }
