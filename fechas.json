@@ -81,6 +81,16 @@
       "mensaje": "¡Día Internacional de la Informática 💻!",
       "color": "lime",
       "fondo": "black"
+    },
+    "12-11": {
+      "mensaje": "¡Día Nacional del Profesional Informático 🧑‍💻!",
+      "color": "lime",
+      "fondo": "black"
+    },
+    "12-25": {
+      "mensaje": "¡Feliz navidad 🎄🎅!",
+      "color": "crimson",
+      "fondo": "antiquewhite"
     }
   }
 }
