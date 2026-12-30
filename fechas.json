@@ -91,6 +91,11 @@
       "mensaje": "¡Feliz navidad 🎄🎅!",
       "color": "crimson",
       "fondo": "antiquewhite"
+    },
+    "12-31": {
+      "mensaje": "¡Feliz fin de año {{ano}} 🎇!",
+      "color": "yellow",
+      "fondo": "darkblue"
     }
   }
 }

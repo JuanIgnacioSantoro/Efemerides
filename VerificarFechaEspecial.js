@@ -33,7 +33,8 @@ async function verificarFechaEspecial() {
 
 		// 7. Devolver o mostrar el resultado
 		if (evento) {
-			valor.textContent = evento.mensaje;
+			const texto = evento.mensaje.replace('{{ano}}', ano) 
+			valor.textContent = texto;
 			valor.style.color = evento.color;
 			fondo.style.backgroundColor = evento.fondo;
 			console.log(
